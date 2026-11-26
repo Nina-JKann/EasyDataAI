@@ -41,6 +41,15 @@
 - **P2**：RAG 六段链路、Agentic RAG、三层归因框架和问题诊断决策树；
 - **I2**：Embedding、向量索引、混合检索、重排、权限过滤和评测方法。
 
+### Task 4：AI 数据层与 SQL × AI
+
+- [D2 / I3 学习笔记](notes/task4-d2-i3-learning-notes.md)
+
+对应内容：
+
+- **D2**：Chunking、Embedding 选型、混合搜索和 AI 应用数据层实践；
+- **I3**：SQL AI Functions、远程模型调用、超时重试、事务边界和可观测性。
+
 ## 后续计划
 
 - 按课程顺序持续补充学习笔记；
