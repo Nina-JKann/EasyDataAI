@@ -50,6 +50,15 @@
 - **D2**：Chunking、Embedding 选型、混合搜索和 AI 应用数据层实践；
 - **I3**：SQL AI Functions、远程模型调用、超时重试、事务边界和可观测性。
 
+### Task 5：Agent 记忆与 File SQL
+
+- [P3 / I4 学习笔记](notes/task5-p3-i4-learning-notes.md)
+
+对应内容：
+
+- **P3**：短期、语义、情景和程序记忆，遗忘曲线、冲突解决与多 Agent 隔离；
+- **I4**：本地文件的临时关系化、动态 Schema、文件一致性、路径安全和工具协议。
+
 ## 后续计划
 
 - 按课程顺序持续补充学习笔记；
