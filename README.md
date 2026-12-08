@@ -68,6 +68,15 @@
 - **D3**：Agentic RAG 完整链路、混合检索对比、查询改写、自适应检索、引用校验和评测；
 - **I5**：AI 列的生命周期、异步生成、事务一致性、索引维护、行级重试和成本治理。
 
+### Task 7：Skill 与上下文工程
+
+- [P4 / I6 学习笔记](notes/task7-p4-i6-learning-notes.md)
+
+对应内容：
+
+- **P4**：从程序记忆到 Skill、Skill 设计规范、碎片化治理和按需检索；
+- **I6**：上下文窗口管理、五类数据职责、请求装配以及 MCP / Skill / Plugin 的分工。
+
 ### Task 8：Agent 记忆与 PowerContext
 
 - [D4 / I7 学习笔记](notes/task8-d4-i7-learning-notes.md)
